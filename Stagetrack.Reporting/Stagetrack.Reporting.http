@@ -1,0 +1,6 @@
+@Stagetrack.Reporting_HostAddress = http://localhost:5195
+
+GET {{Stagetrack.Reporting_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

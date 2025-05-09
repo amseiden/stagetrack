@@ -1,0 +1,13 @@
+/Users/amseiden/Documents/dc/tools/stagetrack/Stagetrack.SharedKernel/bin/Debug/net8.0/Stagetrack.SharedKernel.deps.json
+/Users/amseiden/Documents/dc/tools/stagetrack/Stagetrack.SharedKernel/bin/Debug/net8.0/Stagetrack.SharedKernel.dll
+/Users/amseiden/Documents/dc/tools/stagetrack/Stagetrack.SharedKernel/bin/Debug/net8.0/Stagetrack.SharedKernel.pdb
+/Users/amseiden/Documents/dc/tools/stagetrack/Stagetrack.SharedKernel/obj/Debug/net8.0/Stagetrack.SharedKernel.csproj.AssemblyReference.cache
+/Users/amseiden/Documents/dc/tools/stagetrack/Stagetrack.SharedKernel/obj/Debug/net8.0/Stagetrack.SharedKernel.GeneratedMSBuildEditorConfig.editorconfig
+/Users/amseiden/Documents/dc/tools/stagetrack/Stagetrack.SharedKernel/obj/Debug/net8.0/Stagetrack.SharedKernel.AssemblyInfoInputs.cache
+/Users/amseiden/Documents/dc/tools/stagetrack/Stagetrack.SharedKernel/obj/Debug/net8.0/Stagetrack.SharedKernel.AssemblyInfo.cs
+/Users/amseiden/Documents/dc/tools/stagetrack/Stagetrack.SharedKernel/obj/Debug/net8.0/Stagetrack.SharedKernel.csproj.CoreCompileInputs.cache
+/Users/amseiden/Documents/dc/tools/stagetrack/Stagetrack.SharedKernel/obj/Debug/net8.0/Stagetrack.SharedKernel.sourcelink.json
+/Users/amseiden/Documents/dc/tools/stagetrack/Stagetrack.SharedKernel/obj/Debug/net8.0/Stagetrack.SharedKernel.dll
+/Users/amseiden/Documents/dc/tools/stagetrack/Stagetrack.SharedKernel/obj/Debug/net8.0/refint/Stagetrack.SharedKernel.dll
+/Users/amseiden/Documents/dc/tools/stagetrack/Stagetrack.SharedKernel/obj/Debug/net8.0/Stagetrack.SharedKernel.pdb
+/Users/amseiden/Documents/dc/tools/stagetrack/Stagetrack.SharedKernel/obj/Debug/net8.0/ref/Stagetrack.SharedKernel.dll

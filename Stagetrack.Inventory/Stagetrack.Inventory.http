@@ -1,0 +1,6 @@
+@Stagetrack.Inventory_HostAddress = http://localhost:5249
+
+GET {{Stagetrack.Inventory_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

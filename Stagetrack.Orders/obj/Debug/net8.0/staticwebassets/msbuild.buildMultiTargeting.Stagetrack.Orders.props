@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/Stagetrack.Orders.props" />
+</Project>

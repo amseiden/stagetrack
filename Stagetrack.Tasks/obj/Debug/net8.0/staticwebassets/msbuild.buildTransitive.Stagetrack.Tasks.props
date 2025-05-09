@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../buildMultiTargeting/Stagetrack.Tasks.props" />
+</Project>

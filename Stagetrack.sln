@@ -1,0 +1,58 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Stagetrack.Users", "Stagetrack.Users\Stagetrack.Users.csproj", "{1C5D3893-B3B7-4FAB-BDFA-EAD2740245C7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Stagetrack.Projects", "Stagetrack.Projects\Stagetrack.Projects.csproj", "{C0CAA7A9-BAD6-4D60-B43C-78324DEDE13E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Stagetrack.Tasks", "Stagetrack.Tasks\Stagetrack.Tasks.csproj", "{8EE2D9CD-876E-4204-9777-6DA7D7D47EBF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Stagetrack.Inventory", "Stagetrack.Inventory\Stagetrack.Inventory.csproj", "{82DFAB5D-4CBB-4BF8-AF1F-558476B2C6E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Stagetrack.Orders", "Stagetrack.Orders\Stagetrack.Orders.csproj", "{AF95C38A-561D-4D90-A362-DF6CF68BB475}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Stagetrack.Reporting", "Stagetrack.Reporting\Stagetrack.Reporting.csproj", "{525B90FD-9AFE-461C-A599-A3759CF8E503}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Stagetrack.SharedKernel", "Stagetrack.SharedKernel\Stagetrack.SharedKernel.csproj", "{C97423D2-BF1D-4F27-953E-E64C1BFA5297}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1C5D3893-B3B7-4FAB-BDFA-EAD2740245C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1C5D3893-B3B7-4FAB-BDFA-EAD2740245C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1C5D3893-B3B7-4FAB-BDFA-EAD2740245C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1C5D3893-B3B7-4FAB-BDFA-EAD2740245C7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C0CAA7A9-BAD6-4D60-B43C-78324DEDE13E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C0CAA7A9-BAD6-4D60-B43C-78324DEDE13E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C0CAA7A9-BAD6-4D60-B43C-78324DEDE13E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C0CAA7A9-BAD6-4D60-B43C-78324DEDE13E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8EE2D9CD-876E-4204-9777-6DA7D7D47EBF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8EE2D9CD-876E-4204-9777-6DA7D7D47EBF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8EE2D9CD-876E-4204-9777-6DA7D7D47EBF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8EE2D9CD-876E-4204-9777-6DA7D7D47EBF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{82DFAB5D-4CBB-4BF8-AF1F-558476B2C6E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{82DFAB5D-4CBB-4BF8-AF1F-558476B2C6E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{82DFAB5D-4CBB-4BF8-AF1F-558476B2C6E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{82DFAB5D-4CBB-4BF8-AF1F-558476B2C6E1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AF95C38A-561D-4D90-A362-DF6CF68BB475}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF95C38A-561D-4D90-A362-DF6CF68BB475}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF95C38A-561D-4D90-A362-DF6CF68BB475}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF95C38A-561D-4D90-A362-DF6CF68BB475}.Release|Any CPU.Build.0 = Release|Any CPU
+		{525B90FD-9AFE-461C-A599-A3759CF8E503}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{525B90FD-9AFE-461C-A599-A3759CF8E503}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{525B90FD-9AFE-461C-A599-A3759CF8E503}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{525B90FD-9AFE-461C-A599-A3759CF8E503}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C97423D2-BF1D-4F27-953E-E64C1BFA5297}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C97423D2-BF1D-4F27-953E-E64C1BFA5297}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C97423D2-BF1D-4F27-953E-E64C1BFA5297}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C97423D2-BF1D-4F27-953E-E64C1BFA5297}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
