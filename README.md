@@ -1,101 +1,136 @@
 # Stagetrack - Modular Warehouse Management System
 
-Stagetrack is a modern, modular Warehouse Management System (WMS) built with .NET 8 and following clean architecture principles. It provides a comprehensive solution for managing warehouse operations, inventory tracking, and logistics processes.
+Stagetrack is a modern, modular Warehouse Management System (WMS) built with .NET 8 and clean architecture principles. It enables efficient digitalization of warehouse operations including project planning, task execution, inventory control, order fulfillment, and analytics.
 
-## 🏗️ Architecture
+## 🏗️ Architecture Overview
 
-The solution follows a modular monolith architecture with the following modules:
+Stagetrack is structured as a modular monolith. Each module is self-contained and follows clean architecture principles with separate layers for API Controllers, Application Services, Domain Models, and Data Access. Communication between modules is currently implicit through shared models (SharedKernel).
 
-- **Stagetrack.Users** - Authentication and user management
-- **Stagetrack.Projects** - Project creation and lifecycle tracking
-- **Stagetrack.Tasks** - Task creation, assignment, and status updates
-- **Stagetrack.Inventory** - Inventory tracking and stock updates
-- **Stagetrack.Orders** - Managing inbound and outbound orders
-- **Stagetrack.Reporting** - Generating reports and dashboards
-- **Stagetrack.SharedKernel** - Shared models, interfaces, and utilities
+### ✅ Modules
 
-Each module is designed to be independent and follows clean architecture principles with separate layers for:
-- API Controllers
-- Application Services
-- Domain Models
-- Data Access
+#### **Stagetrack.Users** - Authentication and User Management
+- JWT-based authentication and role-based authorization
+- Roles: Admin, Company, Employee, Vendor, Customer
+- Secure registration and login (BCrypt)
+- Unique email/username constraints
+- Token-protected user profile endpoint
+- Swagger: `http://localhost:5178/swagger`
+
+#### **Stagetrack.Projects** - Project Lifecycle Management
+- Create and manage logistics-related projects
+- Supports project types and statuses
+- Tracks metadata such as customer, start date, and deadlines
+- AutoMapper and FluentValidation integration
+- Swagger: `http://localhost:5180/swagger`
+
+#### **Stagetrack.Tasks** - Task Management
+- Create, assign, and track task progress
+- Tasks can be linked to projects and users
+- Status tracking (Pending, In Progress, Done)
+- Priority and deadline handling
+- Swagger: `http://localhost:5179/swagger`
+
+#### **Stagetrack.Inventory** - Inventory Item Tracking
+- Add and manage inventory items with detailed attributes:
+  - Dimensions (mm), weight (kg), temperature constraints
+  - SKU, barcode, batch/serial numbers, RFID tag
+  - Handling instructions and palletization data
+- Filtering and pagination by SKU, name, company, etc.
+- Soft delete implementation
+- Swagger: `http://localhost:5181/swagger`
+
+#### **Stagetrack.Orders** - Inbound and Outbound Order Processing
+- Manage orders containing multiple line items
+- Support for different order types (inbound, outbound)
+- Track order status and timestamps
+- Integrates with Inventory module for item references
+- Swagger: `http://localhost:5182/swagger`
+
+#### **Stagetrack.Reporting** - Analytics and Dashboards
+- Generate reports such as stock overview and task summary
+- Queries span across Inventory, Projects, and Tasks
+- Mapping and aggregation via AutoMapper
+- Expandable for future dashboard visualizations
+- Swagger: `http://localhost:5183/swagger`
+
+#### **Stagetrack.SharedKernel**
+- Shared utility classes, enums, constants, and interfaces
+- Common `BaseEntity`, `AuditableEntity`, enums (e.g., TaskStatus)
+- Keeps modules decoupled and consistent
+
+---
 
 ## 🚀 Getting Started
 
 ### Prerequisites
 
 - .NET 8 SDK
-- SQLite (for development)
-- Visual Studio 2022, VS Code, or JetBrains Rider
+- PostgreSQL (local or Docker)
+- JetBrains Rider / Visual Studio / VS Code
 
-### Building and Running
+### Running Modules
 
-1. Clone the repository
-```bash
-git clone https://github.com/yourusername/stagetrack.git
-cd stagetrack
-```
+Each module runs independently on a unique port. Example:
 
-2. Build the solution
-```bash
-dotnet build
-```
-
-3. Run the desired module (e.g., Tasks module)
 ```bash
 cd Stagetrack.Tasks
 dotnet run
 ```
 
-### Development Database
+### 🔍 Swagger UI Auto-Launch
 
-The system uses SQLite for development. The connection string can be found in `appsettings.Development.json` of each module.
+All modules are configured to automatically open Swagger UI 
+in the browser upon startup only in development environment. 
 
-## 📚 API Documentation
+✅ LaunchSettings.json
+- `"launchBrowser": true` and `"launchUrl": "swagger"` set for each module
+- Works in IDEs like Rider and Visual Studio
 
-Each module exposes its API documentation via Swagger UI at `/swagger` endpoint when running in development mode.
+✅ Program.cs Fallback Logic
+If launched via `dotnet run` or other CLI tools:
+- Automatically opens the Swagger UI in the browser
+- Runs only in development environment
+- Cross-platform support (Windows, macOS, Linux)
+- Uses `Task.Run` to avoid blocking the main thread
+- Catches and ignores any launch errors
+- Waits 2 seconds before launching for better reliability
 
-Common endpoints across modules:
-- `POST /{resource}` - Create a new resource
-- `GET /{resource}/{id}` - Get resource by ID
-- `PUT /{resource}/{id}` - Update resource
-- `DELETE /{resource}/{id}` - Delete resource
-- `GET /{resource}` - List resources (with pagination)
+> This ensures a smooth developer experience regardless of how you start each module.
+
+Access Swagger UI at:
+- `http://localhost:5178/swagger` (Users)
+- `http://localhost:5179/swagger` (Tasks)
+- `http://localhost:5180/swagger` (Projects)
+- `http://localhost:5181/swagger` (Inventory)
+- `http://localhost:5182/swagger` (Orders)
+- `http://localhost:5183/swagger` (Reporting)
+
+> Each module opens its Swagger UI automatically at launch.
 
 ## 🧪 Testing
 
-The solution includes unit tests using xUnit and Moq. To run the tests:
-
+Run unit tests:
 ```bash
 dotnet test
 ```
 
-## 📦 Dependencies
+## 🛡️ Security
+
+- JWT Bearer tokens
+- Secure password hashing with BCrypt
+- Role-based endpoint protection
+- FluentValidation for all inputs
+- CORS configured per environment
+
+## 📚 Technologies
 
 - ASP.NET Core 8
-- Entity Framework Core
+- PostgreSQL via EF Core
+- FluentValidation
 - AutoMapper
-- MediatR
 - Swagger/OpenAPI
-- xUnit
-- Moq
-
-## 🔒 Security
-
-- JWT-based authentication
-- Role-based authorization
-- Password hashing
-- HTTPS enforcement
-- CORS policy configuration
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Commit your changes
-4. Push to the branch
-5. Create a Pull Request
+- xUnit / Moq
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+MIT License. See LICENSE file.

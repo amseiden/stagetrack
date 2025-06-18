@@ -23,7 +23,17 @@ public class ProjectsDbContext : DbContext
             entity.Property(e => e.EcosystemId).IsRequired().HasMaxLength(50);
             entity.Property(e => e.SystemId).IsRequired().HasMaxLength(50);
             entity.Property(e => e.Status).IsRequired();
+            entity.Property(e => e.Priority).IsRequired();
+            entity.Property(e => e.Budget).IsRequired();
+            entity.Property(e => e.CompanyId);
             entity.Property(e => e.CreatedAt).IsRequired();
+            entity.Property(e => e.CompletedAt);
+            
+            // Add indexes for commonly queried fields
+            entity.HasIndex(e => e.Status);
+            entity.HasIndex(e => e.Priority);
+            entity.HasIndex(e => e.CompanyId);
+            entity.HasIndex(e => e.CreatedAt);
         });
     }
 } 

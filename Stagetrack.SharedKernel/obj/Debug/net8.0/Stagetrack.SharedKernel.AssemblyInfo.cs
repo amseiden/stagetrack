@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Stagetrack.SharedKernel")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0150ade74f3b978accfb2bcd5237054a6570b304")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+03467d2595fbbe3431f11ea516fb6d323a87d17d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Stagetrack.SharedKernel")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Stagetrack.SharedKernel")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

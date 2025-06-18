@@ -7,13 +7,21 @@ public class Order
 {
     public Guid Id { get; set; }
     public string OrderNumber { get; set; } = string.Empty;
-    public OrderStatus Status { get; set; }
     public OrderType Type { get; set; }
-    public List<OrderItem> Products { get; set; } = new();
+    public OrderStatus Status { get; set; }
+    public Guid? SourceCompanyId { get; set; }
+    public Guid? DestinationCompanyId { get; set; }
+    public DateTime? ExpectedArrivalDate { get; set; }
+    public DateTime? PlannedShipDate { get; set; }
     public DateTime CreatedAt { get; set; }
-    public DateTime? CompletedAt { get; set; }
-    public Guid CreatedById { get; set; }
-    public string Notes { get; set; } = string.Empty;
+    public DateTime UpdatedAt { get; set; }
+    public Guid CreatedByUserId { get; set; }
+    public string? Barcode { get; set; }
+    public bool IsCancelled { get; set; }
+    
+    // Navigation properties
+    public virtual ICollection<OrderLine> OrderLines { get; set; } = new List<OrderLine>();
+    public virtual ICollection<OrderEvent> OrderEvents { get; set; } = new List<OrderEvent>();
 }
 
 public class OrderItem
@@ -26,16 +34,16 @@ public class OrderItem
 
 public enum OrderStatus
 {
-    Draft,
     Pending,
-    Processing,
-    Completed,
+    Received,
+    Picked,
+    Packed,
+    Shipped,
     Cancelled
 }
 
 public enum OrderType
 {
     Inbound,
-    Outbound,
-    Transfer
+    Outbound
 } 

@@ -25,6 +25,13 @@ public class TasksDbContext : DbContext
             entity.Property(e => e.AssignedTo).IsRequired();
             entity.Property(e => e.Status).IsRequired();
             entity.Property(e => e.CreatedAt).IsRequired();
+            entity.Property(e => e.UpdatedAt);
+            
+            // Add indexes for commonly queried fields
+            entity.HasIndex(e => e.ProjectId);
+            entity.HasIndex(e => e.AssignedTo);
+            entity.HasIndex(e => e.Status);
+            entity.HasIndex(e => e.CreatedAt);
         });
     }
 } 
