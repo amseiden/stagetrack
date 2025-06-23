@@ -1,0 +1,206 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: system-ui, sans-serif;
+  }
+  body {
+    @apply transition-colors duration-300;
+  }
+  /* Japanese Theme (default) */
+  .theme-japanese body {
+    @apply bg-japanese-beige text-japanese-charcoal;
+  }
+  .theme-japanese.dark body {
+    @apply bg-japanese-charcoal text-japanese-beige;
+  }
+  /* Classic Theme */
+  .theme-classic body {
+    @apply bg-classic-background text-classic-text;
+  }
+  .theme-classic.dark body {
+    @apply bg-classic-text text-classic-background;
+  }
+}
+
+@layer components {
+  /* Card */
+  .card {
+    @apply rounded-xl border shadow-lg p-6 transition-colors duration-300;
+  }
+  .theme-japanese .card {
+    @apply border-japanese-brown bg-japanese-beige/90;
+  }
+  .theme-japanese.dark .card {
+    @apply bg-japanese-brown/60 border-japanese-brown;
+  }
+  .theme-classic .card {
+    @apply border-classic-border bg-classic-surface;
+  }
+  .theme-classic.dark .card {
+    @apply bg-classic-text border-classic-border text-classic-background;
+  }
+
+  /* KPI Card */
+  .kpi-card {
+    @apply card flex items-center gap-4 shadow-md;
+  }
+  .theme-japanese .kpi-card {
+    @apply bg-japanese-beige/80 border-japanese-brown;
+  }
+  .theme-japanese.dark .kpi-card {
+    @apply bg-japanese-khaki/40 border-japanese-khaki;
+  }
+  .theme-classic .kpi-card {
+    @apply bg-classic-surface border-classic-border;
+  }
+  .theme-classic.dark .kpi-card {
+    @apply bg-classic-text border-classic-border text-classic-background;
+  }
+
+  /* Primary Button */
+  .btn-primary {
+    @apply font-semibold py-2 px-4 rounded-lg shadow-sm border transition-colors duration-200;
+  }
+  .theme-japanese .btn-primary {
+    @apply bg-japanese-red hover:bg-japanese-brown text-japanese-beige border-japanese-brown;
+  }
+  .theme-japanese.dark .btn-primary {
+    @apply bg-japanese-red hover:bg-japanese-brown text-japanese-beige border-japanese-brown;
+  }
+  .theme-classic .btn-primary {
+    @apply bg-classic-accent hover:bg-classic-text text-white border-classic-accent;
+  }
+  .theme-classic.dark .btn-primary {
+    @apply bg-classic-accent hover:bg-classic-surface text-white border-classic-accent;
+  }
+
+  /* Secondary Button */
+  .btn-secondary {
+    @apply font-semibold py-2 px-4 rounded-lg border transition-colors duration-200;
+  }
+  .theme-japanese .btn-secondary {
+    @apply bg-japanese-khaki hover:bg-japanese-brown text-japanese-beige border-japanese-brown;
+  }
+  .theme-japanese.dark .btn-secondary {
+    @apply bg-japanese-khaki hover:bg-japanese-brown text-japanese-beige border-japanese-brown;
+  }
+  .theme-classic .btn-secondary {
+    @apply bg-classic-surface hover:bg-classic-accent text-classic-text border-classic-border;
+  }
+  .theme-classic.dark .btn-secondary {
+    @apply bg-classic-text hover:bg-classic-accent text-classic-background border-classic-border;
+  }
+
+  /* Input Field */
+  .input-field {
+    @apply w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:border-transparent transition-colors duration-200;
+  }
+  .theme-japanese .input-field {
+    @apply border-japanese-brown bg-japanese-beige text-japanese-charcoal focus:ring-japanese-red;
+  }
+  .theme-japanese.dark .input-field {
+    @apply border-japanese-brown bg-japanese-charcoal text-japanese-beige focus:ring-japanese-red;
+  }
+  .theme-classic .input-field {
+    @apply border-classic-border bg-classic-surface text-classic-text focus:ring-classic-accent;
+  }
+  .theme-classic.dark .input-field {
+    @apply border-classic-border bg-classic-text text-classic-background focus:ring-classic-accent;
+  }
+
+  /* Alerts */
+  .alert-warning {
+    @apply rounded-lg px-4 py-3 flex items-center gap-3 shadow border;
+  }
+  .theme-japanese .alert-warning {
+    @apply bg-japanese-beige/80 border-japanese-brown text-japanese-charcoal;
+  }
+  .theme-japanese.dark .alert-warning {
+    @apply bg-japanese-brown/60 border-japanese-brown text-japanese-beige;
+  }
+  .theme-classic .alert-warning {
+    @apply bg-classic-yellow border-classic-border text-classic-text;
+  }
+  .theme-classic.dark .alert-warning {
+    @apply bg-classic-yellow border-classic-border text-classic-text;
+  }
+
+  .alert-info {
+    @apply rounded-lg px-4 py-3 flex items-center gap-3 shadow border;
+  }
+  .theme-japanese .alert-info {
+    @apply bg-japanese-brown/30 border-japanese-khaki text-japanese-khaki;
+  }
+  .theme-japanese.dark .alert-info {
+    @apply bg-japanese-charcoal/60 border-japanese-khaki text-japanese-beige;
+  }
+  .theme-classic .alert-info {
+    @apply bg-classic-green border-classic-border text-classic-text;
+  }
+  .theme-classic.dark .alert-info {
+    @apply bg-classic-green border-classic-border text-classic-text;
+  }
+
+  .alert-error {
+    @apply rounded-lg px-4 py-3 flex items-center gap-3 shadow border;
+  }
+  .theme-classic .alert-error {
+    @apply bg-classic-red border-classic-border text-classic-text;
+  }
+  .theme-classic.dark .alert-error {
+    @apply bg-classic-red border-classic-border text-classic-text;
+  }
+
+  /* KPI Number/Status */
+  .kpi-number {
+    @apply text-2xl font-bold;
+  }
+  .theme-japanese .kpi-number {
+    @apply text-japanese-red;
+  }
+  .theme-japanese.dark .kpi-number {
+    @apply text-japanese-beige;
+  }
+  .theme-classic .kpi-number {
+    @apply text-classic-accent;
+  }
+  .theme-classic.dark .kpi-number {
+    @apply text-classic-accent;
+  }
+
+  .kpi-status {
+    @apply ml-2 text-sm font-semibold;
+  }
+  .theme-japanese .kpi-status {
+    @apply text-japanese-red;
+  }
+  .theme-japanese.dark .kpi-status {
+    @apply text-japanese-red;
+  }
+  .theme-classic .kpi-status {
+    @apply text-classic-accent;
+  }
+  .theme-classic.dark .kpi-status {
+    @apply text-classic-accent;
+  }
+
+  /* Dashboard Section Title */
+  .dashboard-section-title {
+    @apply text-lg font-semibold mb-2;
+  }
+  .theme-japanese .dashboard-section-title {
+    @apply text-japanese-charcoal;
+  }
+  .theme-japanese.dark .dashboard-section-title {
+    @apply text-japanese-beige;
+  }
+  .theme-classic .dashboard-section-title {
+    @apply text-classic-text;
+  }
+  .theme-classic.dark .dashboard-section-title {
+    @apply text-classic-background;
+  }
+}

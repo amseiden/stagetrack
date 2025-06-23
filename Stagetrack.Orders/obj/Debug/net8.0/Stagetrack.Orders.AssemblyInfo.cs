@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Stagetrack.Orders")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+03467d2595fbbe3431f11ea516fb6d323a87d17d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9ff139404e08087fa1371762849ae98d1d56c518")]
 [assembly: System.Reflection.AssemblyProductAttribute("Stagetrack.Orders")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Stagetrack.Orders")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

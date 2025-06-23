@@ -4,7 +4,7 @@ Stagetrack is a modern, modular Warehouse Management System (WMS) built with .NE
 
 ## 🏗️ Architecture Overview
 
-Stagetrack is structured as a modular monolith. Each module is self-contained and follows clean architecture principles with separate layers for API Controllers, Application Services, Domain Models, and Data Access. Communication between modules is currently implicit through shared models (SharedKernel).
+Stagetrack is structured as a modular web application. Each module is self-contained and follows clean architecture principles with separate layers for API Controllers, Application Services, Domain Models, and Data Access. Communication between modules is currently implicit through shared models (SharedKernel).
 
 ### ✅ Modules
 
